@@ -4,7 +4,7 @@ permalink: /academic-programs/
 title: Programs & Certificates
 description: Programmes, certifications and specialised training completed.
 nav: true
-nav_order: 2
+nav_order: 3
 ---
 
 {%- comment -%}
