@@ -87,7 +87,7 @@
       "publisher": "EAI FISAT 2026 · Springer, EAI SICC series",
       "releaseDate": "2026",
       "url": "https://fisat.eai-conferences.org/2026/",
-      "summary": "Third author. Accepted, to appear. Ho Chi Minh City, 25–27 November 2026."
+      "summary": "Third author. Best Paper Award. Ho Chi Minh City, 25–27 November 2026."
     },
     {
       "name": "Low-Resource English–Vietnamese Translation: A Comparative Study of mBART-50 and NLLB",
@@ -144,7 +144,9 @@
     { "name": "Research interests", "keywords": ["Agentic AI systems", "Retrieval-augmented generation", "Low-resource machine translation", "LLM evaluation and guardrails"] }
   ],
   "volunteer": [],
-  "awards": [],
+  "awards": [
+    { "title": "Best Paper Award", "date": "2026-11-26", "awarder": "EAI FISAT 2026 · European Alliance for Innovation and FPT University", "url": "https://fisat.eai-conferences.org/2026/", "summary": "For the paper Multi-View Representation Learning and Cross-View Interaction Modeling for Semantic Candidate–Job Matching." }
+  ],
   "languages": [],
   "references": [
     {

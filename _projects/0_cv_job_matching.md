@@ -9,8 +9,9 @@ github: https://github.com/vuhuyng04/cv-job-matching
 ---
 
 My graduation capstone at **FPT University** (AIP491, Can Tho, August 2026), supervised
-by **[Dr. Le The Anh](https://orcid.org/0000-0003-0740-6380)**, and the work behind the paper accepted to
-[EAI FISAT 2026]({{ '/publications/' | relative_url }}).
+by **[Dr. Le The Anh](https://orcid.org/0000-0003-0740-6380)**, and the work behind the
+[EAI FISAT 2026]({{ '/publications/' | relative_url }}) paper that won the conference's
+[Best Paper Award]({{ '/awards/' | relative_url }}).
 
 A recruiter pastes a job description and uploads candidate CVs; the system returns a
 match score, a ranking, and a side-by-side comparison, rather than the keyword overlap
@@ -70,4 +71,3 @@ Team project with Thai Phong Huan, Dang Hoang Kiet and Nguyen Thi Bich Tuyen · 
 <div class="pdf-container">
 <embed src="{{ 'assets/pdf/fisat-acceptance.pdf' | relative_url }}" type="application/pdf" />
 </div>
-
