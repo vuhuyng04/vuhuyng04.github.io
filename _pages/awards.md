@@ -16,16 +16,11 @@ nav_order: 2
 
 ### Best Paper Award — EAI FISAT 2026
 
-**European Alliance for Innovation · FPT University** · November 2026
+EAI–FPT International Conference on Intelligent Systems and Advanced
+Technologies, 25–26 November 2026.
 
-**Multi-View Representation Learning and Cross-View Interaction Modeling for
-Semantic Candidate–Job Matching**
-
-The Anh Le, Phong Huan Thai, <em>Vu Huy Nguyen</em>, Hoang Kiet Dang, and Thi
-Bich Tuyen Nguyen
-
-Awarded at the EAI–FPT International Conference on Intelligent Systems and
-Advanced Technologies, 25–26 November 2026. The paper grew out of my
-[CV–job description matching capstone]({{ '/projects/' | relative_url }}).
+_Multi-View Representation Learning and Cross-View Interaction Modeling for
+Semantic Candidate–Job Matching_ — The Anh Le, Phong Huan Thai,
+<em>Vu Huy Nguyen</em>, Hoang Kiet Dang, and Thi Bich Tuyen Nguyen.
 
 {% include figure.liquid loading="lazy" path="assets/img/awards/fisat-2026-best-paper.jpg" class="img-fluid rounded z-depth-1" zoomable=true alt="Best Paper Award certificate from EAI FISAT 2026" %}
