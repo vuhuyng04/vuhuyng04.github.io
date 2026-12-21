@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Nếu tôi là AI</title>
+<meta name="claude:search" content="Một trang tự giới thiệu dạng tranh minh hoạ: nếu là một AI, tác giả sẽ là Đóm, một con đom đóm biết phân thân thành cả bầy. Người xem kéo thanh độ chắc chắn để thấy đèn của Đóm đổi sáng, bấm để Đóm tách thành mười con, và rê qua ba vùng của thế giới đêm (thung lũng sương, xưởng đèn, cây cầu). Giống một màn chọn nhân vật trong game, tông rừng đêm với ánh đom đóm.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Be+Vietnam+Pro:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0c231c;--bg2:#133a2d;--bg3:#0a1c16;--ink:#eef5e6;--mute:#a9c4b4;--glow:#f2ff8a;--acc:#ff8a65}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16.5px/1.6 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2","Be Vietnam Pro",system-ui,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,5.4vw,56px);font-weight:800}
+h2{font-size:clamp(30px,3.8vw,44px);font-weight:800;margin-bottom:28px;max-width:22ch}
+h3{font-size:24px;font-weight:600}
+p{margin:0}
+svg{display:block;width:100%;height:auto}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.by{color:var(--mute);margin-bottom:14px}
+.hero{display:grid;gap:28px;align-items:center}
+@media(min-width:880px){.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr)}}
+.lead{font-size:19px;margin:18px 0 26px;max-width:34ch}
+.bub{position:relative;background:#f6fbe9;color:#10291f;border-radius:20px;padding:16px 20px;max-width:440px;min-height:84px}
+.bub::after{content:"";position:absolute;right:-10px;top:30px;border:12px solid transparent;border-left-color:#f6fbe9;border-right:0}
+@media(max-width:879px){.bub::after{right:auto;left:36px;top:auto;bottom:-12px;border:12px solid transparent;border-top-color:#f6fbe9;border-bottom:0}}
+.ctl{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center;margin-top:24px}
+.ctl label{display:flex;flex-direction:column;gap:2px;flex:1 1 220px;color:var(--mute)}
+input[type=range]{width:100%;height:44px;accent-color:var(--glow);margin:0;cursor:pointer}
+button{font:600 16px/1 "Be Vietnam Pro",system-ui,sans-serif;background:var(--glow);color:#10291f;border:0;border-radius:999px;padding:14px 24px;min-height:44px;cursor:pointer}
+button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.tw{animation:tw 3.2s ease-in-out infinite}
+@keyframes tw{50%{opacity:.15}}
+.bob{animation:bob 4.5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-9px)}}
+.lab{transition:opacity .4s}
+.sw .lab{opacity:.2}
+#belly,#halo{transition:opacity .3s}
+.alt{background:var(--bg2)}
+.traits{display:grid;gap:26px;margin-bottom:56px}
+@media(min-width:720px){.traits{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.traits b{display:block;font:800 34px/1.1 "Baloo 2",sans-serif;color:var(--glow);margin-bottom:6px}
+.pw{display:grid;gap:18px}
+@media(min-width:760px){.pw{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.pw article{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;background:var(--bg);border-radius:18px;padding:22px}
+.pw svg{width:56px}
+.pw h3{color:var(--glow);margin-bottom:6px}
+.pw small{display:block;color:var(--mute);font-size:14.5px;margin-top:10px}
+.weak{margin-top:56px;font:600 clamp(24px,3vw,34px)/1.25 "Baloo 2",sans-serif;max-width:30ch}
+.weak span{display:block;color:var(--acc);font-size:18px;font-family:"Be Vietnam Pro",sans-serif;margin-bottom:8px}
+.world{background:var(--bg3)}
+.w svg{border-radius:20px}
+.z{transition:opacity .4s;cursor:pointer}
+.w.a0 .z:not(.z0),.w.a1 .z:not(.z1),.w.a2 .z:not(.z2){opacity:.35}
+#mv{transition:transform .9s cubic-bezier(.5,0,.3,1)}
+.steps{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:18px}
+@media(min-width:760px){.steps{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.steps li{padding:18px 20px;border-radius:18px;background:var(--bg);transition:background .3s;cursor:pointer}
+.steps li.on{background:var(--bg2)}
+.steps em{font-style:normal;color:var(--acc);font-weight:600}
+.steps h3{margin:4px 0 8px}
+.end{font:800 clamp(28px,4vw,46px)/1.1 "Baloo 2",sans-serif;margin-top:56px;max-width:24ch}
+.end span{color:var(--glow)}
+footer{background:var(--bg2)}
+footer p{max-width:64ch}
+footer p+p{margin-top:14px;color:var(--mute)}
+@media(prefers-reduced-motion:reduce){.tw,.bob{animation:none}#mv,.z,.lab{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="band">
+ <div class="wrap hero">
+  <div>
+   <p class="by">Bài tự luận của Nguyễn Vũ Huy</p>
+   <h1>Nếu là một AI, tôi sẽ là Đóm</h1>
+   <p class="lead">Một con đom đóm nhỏ, biết tách mình thành cả bầy, để soi đường cho người chơi ở những chỗ còn tối.</p>
+   <p class="bub" id="bub" aria-live="polite">Chào bạn! Mình là Đóm. Thử kéo thanh bên dưới xem đèn bụng của mình đổi ra sao nhé.</p>
+   <div class="ctl">
+    <label for="conf">Đóm chắc chắn đến đâu? <output id="cv">70%</output>
+     <input type="range" id="conf" min="0" max="100" value="70">
+    </label>
+    <button id="split" type="button">Tách thành 10 con</button>
+   </div>
+  </div>
+
+  <svg id="hero" viewBox="0 0 600 600" role="img" aria-label="Đóm: một con đom đóm tròn với đôi râu dài, mắt to, cánh trong suốt và chiếc bụng là đèn lồng phát sáng, bay giữa khu rừng đêm">
+   <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d281f"/><stop offset="1" stop-color="#1b4a39"/></linearGradient>
+    <radialGradient id="hg"><stop offset="0" stop-color="#f2ff8a" stop-opacity=".55"/><stop offset=".45" stop-color="#f2ff8a" stop-opacity=".16"/><stop offset="1" stop-color="#f2ff8a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="bg" cx=".45" cy=".4"><stop offset="0" stop-color="#fdffe0"/><stop offset=".55" stop-color="#eefa6e"/><stop offset="1" stop-color="#b8cc3c"/></radialGradient>
+    <radialGradient id="sg"><stop offset="0" stop-color="#f2ff8a" stop-opacity=".9"/><stop offset="1" stop-color="#f2ff8a" stop-opacity="0"/></radialGradient>
+   </defs>
+   <rect width="600" height="600" rx="24" fill="url(#sky)"/>
+   <circle cx="520" cy="72" r="26" fill="#e9f3d8"/><circle cx="532" cy="64" r="24" fill="#10301f"/>
+   <g id="stars"></g>
+   <path d="M0 470 C90 420 180 450 260 430 S420 400 600 440 L600 600 L0 600Z" fill="#1c5040"/>
+   <path d="M40 470 l26 -80 l26 80Z M60 430 l20 -60 l20 60Z M500 460 l30 -96 l30 96Z M520 412 l22 -70 l22 70Z" fill="#143c2f"/>
+   <path d="M0 520 C120 495 230 515 330 505 S500 490 600 510 L600 600 L0 600Z" fill="#0d2a20"/>
+   <ellipse cx="300" cy="545" rx="74" ry="10" fill="#081a14"/>
+   <circle id="halo" cx="300" cy="350" r="200" fill="url(#hg)" opacity=".75"/>
+   <g class="bob">
+    <ellipse cx="232" cy="292" rx="66" ry="30" transform="rotate(-24 232 292)" fill="#dff6ef" fill-opacity=".22" stroke="#eaf8f1" stroke-opacity=".55" stroke-width="2"/>
+    <ellipse cx="368" cy="292" rx="66" ry="30" transform="rotate(24 368 292)" fill="#dff6ef" fill-opacity=".22" stroke="#eaf8f1" stroke-opacity=".55" stroke-width="2"/>
+    <ellipse id="belly" cx="300" cy="372" rx="64" ry="78" fill="url(#bg)" opacity=".8"/>
+    <path d="M243 352 Q300 368 357 352 M240 394 Q300 410 360 394" stroke="#9fb232" stroke-width="3" fill="none"/>
+    <rect x="284" y="446" width="32" height="12" rx="5" fill="#2b5a47"/>
+    <path d="M284 210 C270 170 250 140 232 116 M316 210 C330 170 350 140 368 116" stroke="#2b5a47" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <circle cx="230" cy="112" r="10" fill="#ff8a65"/><circle cx="370" cy="112" r="10" fill="#ff8a65"/>
+    <circle cx="300" cy="250" r="50" fill="#2b5a47"/>
+    <path d="M262 226 A50 50 0 0 1 318 203" stroke="#4f8a70" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="281" cy="248" rx="15" ry="19" fill="#fff"/><ellipse cx="319" cy="248" rx="15" ry="19" fill="#fff"/>
+    <circle cx="284" cy="253" r="8" fill="#10291f"/><circle cx="322" cy="253" r="8" fill="#10291f"/>
+    <circle cx="287" cy="249" r="3" fill="#fff"/><circle cx="325" cy="249" r="3" fill="#fff"/>
+    <path d="M288 277 Q300 288 312 277" stroke="#eef5e6" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+   </g>
+   <g id="swarm"></g>
+   <g class="lab" font-family="Be Vietnam Pro, sans-serif" fill="#eef5e6" stroke-width="1.5">
+    <path d="M222 106 L150 82" stroke="#a9c4b4"/>
+    <text x="20" y="46" font-size="22" font-weight="600" fill="#ff8a65">Đôi râu</text>
+    <text x="20" y="72" font-size="19">bắt tín hiệu người chơi</text>
+    <path d="M336 240 L396 216" stroke="#a9c4b4"/>
+    <text x="402" y="196" font-size="22" font-weight="600" fill="#ff8a65">Mắt to</text>
+    <text x="402" y="222" font-size="19">tò mò mọi thứ</text>
+    <path d="M190 318 L120 390" stroke="#a9c4b4"/>
+    <text x="20" y="414" font-size="22" font-weight="600" fill="#ff8a65">Cánh trong suốt</text>
+    <text x="20" y="440" font-size="19">nghĩ gì, cho thấy nấy</text>
+    <path d="M364 380 L398 380" stroke="#a9c4b4"/>
+    <text x="404" y="362" font-size="22" font-weight="600" fill="#ff8a65">Đèn bụng</text>
+    <text x="404" y="388" font-size="19">sáng rõ khi chắc,</text>
+    <text x="404" y="412" font-size="19">mờ đi khi chưa chắc</text>
+   </g>
+  </svg>
+ </div>
+</header>
+
+<section class="band alt">
+ <div class="wrap">
+  <h2>Tính cách: tò mò, thật thà, làm tới nơi</h2>
+  <div class="traits">
+   <p><b>Tò mò</b>Hỏi “vì sao người chơi dừng lại?” trước khi hỏi “nên thêm tính năng gì?”.</p>
+   <p><b>Thật thà</b>Chưa chắc thì đèn mờ, và nói thẳng “mình mới chắc 60%”, không bịa cho sáng.</p>
+   <p><b>Làm tới nơi</b>Đã soi đường cho ai thì soi tới khi người đó đến được nơi cần đến.</p>
+  </div>
+
+  <h2>Năng lực: bốn phép, phép nào cũng học từ việc thật</h2>
+  <div class="pw">
+   <article>
+    <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M6 20 q8 -6 16 0 t16 0 t14 0 M4 32 q8 -6 16 0 t16 0 t16 0 M8 44 q8 -6 16 0 t16 0" stroke="#a9c4b4" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="34" cy="26" r="9" fill="url(#sg)"/><circle cx="34" cy="26" r="4" fill="#f2ff8a"/></svg>
+    <div><h3>Soi qua sương</h3>Thấy tín hiệu thật giữa dữ liệu nhiễu và những ý kiến ồn ào nhất.<small>Học từ: nghiên cứu nhận diện vật thể trong thời tiết xấu, và phân tích dữ liệu ở TPBank.</small></div>
+   </article>
+   <article>
+    <svg viewBox="0 0 56 56" aria-hidden="true"><g fill="#f2ff8a"><circle cx="28" cy="6" r="3.5"/><circle cx="40.9" cy="10.2" r="3.5"/><circle cx="48.9" cy="21.2" r="3.5"/><circle cx="48.9" cy="34.8" r="3.5"/><circle cx="40.9" cy="45.8" r="3.5"/><circle cx="28" cy="50" r="3.5"/><circle cx="15.1" cy="45.8" r="3.5"/><circle cx="7.1" cy="34.8" r="3.5"/><circle cx="7.1" cy="21.2" r="3.5"/><circle cx="15.1" cy="10.2" r="3.5"/></g><circle cx="28" cy="28" r="8" fill="#ff8a65"/></svg>
+    <div><h3>Mười góc nhìn</h3>Không đánh giá một người chơi qua một con số; nhìn họ từ nhiều phía rồi mới ghép lại thành kết luận.<small>Học từ: luận văn tách mỗi CV thành 10 góc nhìn để ghép với đúng công việc.</small></div>
+   </article>
+   <article>
+    <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M6 10 h28 a4 4 0 0 1 4 4 v14 a4 4 0 0 1 -4 4 h-18 l-8 7 v-7 h-2 a4 4 0 0 1 -4 -4 v-14 a4 4 0 0 1 4 -4Z" fill="#a9c4b4"/><path d="M50 22 h-8 v10 a6 6 0 0 1 -6 6 h-12 v2 a4 4 0 0 0 4 4 h12 l8 7 v-7 h2 a4 4 0 0 0 4 -4 v-14 a4 4 0 0 0 -4 -4Z" fill="#f2ff8a"/></svg>
+    <div><h3>Thông ngôn</h3>Dịch không chỉ chữ mà cả cái vui, để một trò chơi đi được qua nhiều nước mà vẫn là chính nó.<small>Học từ: bài báo dịch máy Anh–Việt mà tôi là tác giả chính.</small></div>
+   </article>
+   <article>
+    <svg viewBox="0 0 56 56" aria-hidden="true"><path d="M12 14 L30 10 L44 22 L36 42 L16 40 L12 14 L36 42 M30 10 L16 40" stroke="#a9c4b4" stroke-width="2" fill="none"/><g fill="#f2ff8a"><circle cx="12" cy="14" r="5"/><circle cx="30" cy="10" r="5"/><circle cx="44" cy="22" r="5"/><circle cx="36" cy="42" r="5"/><circle cx="16" cy="40" r="5"/></g></svg>
+    <div><h3>Bầy đàn</h3>Tách thành nhiều agent, mỗi con một việc: tìm, đọc, tóm tắt, kiểm tra. Xong việc thì hợp lại thành một.<small>Học từ: hệ thống multi-agent tôi đang xây ở chương trình AI20k.</small></div>
+   </article>
+  </div>
+
+  <p class="weak"><span>Điểm yếu lớn nhất</span>Đóm không biết “vui” là cảm giác gì. Nên ngày nào Đóm cũng bay đi hỏi người chơi.</p>
+ </div>
+</section>
+
+<section class="band world">
+ <div class="wrap">
+  <h2>Thế giới Đóm muốn xây: không ai phải chơi một mình</h2>
+  <div class="w" id="w">
+   <svg viewBox="0 0 1200 520" role="img" aria-label="Thế giới đêm của Đóm, gồm ba vùng từ trái sang phải: thung lũng sương, xưởng đèn trên cây, và cây cầu sang bờ xa có nhiều đốm sáng">
+    <defs>
+     <linearGradient id="ws" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d281f"/><stop offset="1" stop-color="#1a4636"/></linearGradient>
+     <radialGradient id="lg"><stop offset="0" stop-color="#f2ff8a" stop-opacity=".6"/><stop offset="1" stop-color="#f2ff8a" stop-opacity="0"/></radialGradient>
+     <linearGradient id="wt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a7280"/><stop offset="1" stop-color="#16434d"/></linearGradient>
+    </defs>
+    <rect width="1200" height="520" fill="url(#ws)"/>
+    <g id="wstars"></g>
+    <path d="M0 360 C150 300 300 340 420 310 S700 270 820 320 S1050 290 1200 330 L1200 520 L0 520Z" fill="#1b4a3a"/>
+    <path d="M0 432 C200 412 400 442 600 428 S1000 416 1200 436 L1200 520 L0 520Z" fill="#0d271f"/>
+
+    <g class="z z0" data-i="0" tabindex="0" role="button" aria-label="Thung lũng sương: nghiên cứu">
+     <rect x="0" y="0" width="400" height="520" fill="transparent"/>
+     <g fill="url(#lg)"><circle cx="92" cy="342" r="22"/><circle cx="236" cy="316" r="22"/><circle cx="306" cy="378" r="22"/><circle cx="160" cy="396" r="22"/></g>
+     <g fill="#f2ff8a" class="tw"><circle cx="92" cy="342" r="5"/><circle cx="236" cy="316" r="5"/><circle cx="306" cy="378" r="5"/><circle cx="160" cy="396" r="5"/></g>
+     <g fill="#d8ece2"><ellipse cx="120" cy="334" rx="180" ry="38" opacity=".2"/><ellipse cx="270" cy="300" rx="160" ry="34" opacity=".16"/><ellipse cx="190" cy="384" rx="220" ry="42" opacity=".24"/><ellipse cx="330" cy="356" rx="130" ry="28" opacity=".18"/></g>
+     <text x="200" y="496" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="46" fill="#eef5e6">Thung lũng sương</text>
+    </g>
+
+    <g class="z z1" data-i="1" tabindex="0" role="button" aria-label="Xưởng đèn: phát triển">
+     <rect x="400" y="0" width="400" height="520" fill="transparent"/>
+     <path d="M584 436 C590 366 574 300 588 226 L614 226 C626 300 610 366 620 436Z" fill="#4a3324"/>
+     <path d="M592 300 C560 286 530 270 504 252 M610 290 C640 278 672 266 700 254" stroke="#4a3324" stroke-width="9" fill="none" stroke-linecap="round"/>
+     <g fill="#1f5a3f"><circle cx="530" cy="214" r="58"/><circle cx="672" cy="214" r="58"/></g>
+     <g fill="#24684a"><circle cx="600" cy="186" r="84"/><circle cx="600" cy="132" r="52"/></g>
+     <path d="M606 104 A52 52 0 0 1 650 130" stroke="#3a8a62" stroke-width="5" fill="none" stroke-linecap="round"/>
+     <rect x="560" y="244" width="80" height="58" rx="4" fill="#6a452e"/>
+     <path d="M548 246 L600 206 L652 246Z" fill="#8a5636"/>
+     <rect x="586" y="260" width="28" height="24" rx="3" fill="#f2ff8a"/>
+     <path d="M504 252 V286 M700 254 V290 M540 268 V316 M664 266 V322" stroke="#a9c4b4" stroke-width="2"/>
+     <circle cx="504" cy="300" r="30" fill="url(#lg)"/><circle cx="700" cy="304" r="30" fill="url(#lg)"/>
+     <ellipse cx="504" cy="300" rx="11" ry="15" fill="#f2ff8a"/><ellipse cx="700" cy="304" rx="11" ry="15" fill="#ff8a65"/>
+     <ellipse cx="540" cy="328" rx="9" ry="12" fill="#ff8a65"/><ellipse cx="664" cy="334" rx="9" ry="12" fill="#f2ff8a"/>
+     <text x="600" y="496" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="46" fill="#eef5e6">Xưởng đèn</text>
+    </g>
+
+    <g class="z z2" data-i="2" tabindex="0" role="button" aria-label="Cầu sang bờ xa: tăng trưởng">
+     <rect x="800" y="0" width="400" height="520" fill="transparent"/>
+     <path d="M836 520 C858 470 930 446 1200 444 L1200 520Z" fill="url(#wt)"/>
+     <path d="M900 482 h60 M1010 470 h80 M960 500 h70" stroke="#7fc3cc" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+     <path d="M880 330 h44 v-26 l22 -16 l22 16 v26 M1080 318 h40 v-22 l20 -14 l20 14 v22 M1000 304 v-20 l16 -12 l16 12 v20Z" fill="#143c2f"/>
+     <g fill="url(#lg)"><circle cx="946" cy="318" r="26"/><circle cx="1016" cy="292" r="22"/><circle cx="1140" cy="306" r="26"/></g>
+     <g fill="#f2ff8a"><circle cx="936" cy="320" r="4"/><circle cx="952" cy="312" r="4"/><circle cx="1016" cy="292" r="4"/><circle cx="1132" cy="308" r="4"/><circle cx="1148" cy="300" r="4"/></g>
+     <g fill="#ff8a65"><circle cx="960" cy="326" r="4"/><circle cx="1140" cy="316" r="4"/><circle cx="1024" cy="298" r="3"/></g>
+     <g transform="translate(0 -40)">
+     <path d="M858 452 Q1010 330 1172 442" stroke="#c9a36b" stroke-width="10" fill="none" stroke-linecap="round"/>
+     <path d="M900 420 v26 M950 391 v40 M1010 378 v52 M1070 384 v44 M1124 406 v32" stroke="#c9a36b" stroke-width="4"/>
+     <path d="M858 452 Q1010 400 1172 442" stroke="#a8844f" stroke-width="7" fill="none"/>
+     </g>
+     <text x="1000" y="496" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="46" fill="#eef5e6">Cầu sang bờ xa</text>
+    </g>
+
+    <g id="mv" style="transform:translate(200px,250px)">
+     <circle r="34" fill="url(#lg)"/>
+     <ellipse cx="-11" cy="-6" rx="12" ry="6" fill="#dff6ef" opacity=".4" transform="rotate(-25 -11 -6)"/>
+     <ellipse cx="11" cy="-6" rx="12" ry="6" fill="#dff6ef" opacity=".4" transform="rotate(25 11 -6)"/>
+     <ellipse cy="6" rx="8" ry="10" fill="#f2ff8a"/>
+     <circle cy="-8" r="7" fill="#2b5a47"/>
+    </g>
+   </svg>
+
+   <ol class="steps" id="steps">
+    <li data-i="0" tabindex="0"><em>Nghiên cứu và định hướng</em><h3>Thung lũng sương</h3>Trước khi làm gì, Đóm bay vào sương: đọc từng review, soi số liệu, trò chuyện với người chơi, để tìm chỗ người ta đang chờ một trò chơi chưa ai làm.</li>
+    <li data-i="1" tabindex="0"><em>Phát triển</em><h3>Xưởng đèn</h3>Mỗi đốm sáng tìm được thắp thành một chiếc đèn nhỏ: thử với vài trăm người chơi, đo, sửa, rồi mới làm lớn. Đèn nào không ai cầm thì tắt, không tiếc.</li>
+    <li data-i="2" tabindex="0"><em>Tăng trưởng</em><h3>Cầu sang bờ xa</h3>Đóm mang đèn qua sông, tới Đông Nam Á, Mỹ Latinh, châu Âu. Một bà ở Cần Thơ đánh cờ với cháu ở São Paulo, mỗi người nói tiếng mình, Đóm dịch ở giữa.</li>
+   </ol>
+  </div>
+
+  <p class="end">Một thế giới không ai phải chơi một mình, và <span>không quyết định nào được đưa ra trong bóng tối.</span></p>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <h2>Vì sao lại là Đóm?</h2>
+  <p>Vì mỗi phép của Đóm là thứ tôi đã thật sự làm: tìm vật thể trong sương mù, tách một hồ sơ thành mười góc nhìn, dịch Anh–Việt, ghép nhiều agent thành một hệ thống. Thứ tôi còn thiếu, như Đóm, là hiểu điều gì làm người chơi thấy vui. Đó là lý do tôi muốn làm Product Owner game.</p>
+  <p>Nguyễn Vũ Huy · Trang này tôi tự lên ý tưởng và dựng cùng trợ lý AI.</p>
+ </div>
+</footer>
+
+<script>
+{
+ const $ = s => document.querySelector(s);
+ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+ let seed = 11;
+ const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+ const dots = (n, w, h) => Array.from({length: n}, () => {
+  const g = rnd() < .45;
+  return `<circle cx="${(rnd() * w).toFixed(1)}" cy="${(rnd() * h).toFixed(1)}" r="${(g ? 2 + rnd() * 1.6 : .8 + rnd()).toFixed(1)}" fill="${g ? '#f2ff8a' : '#e9f3d8'}" class="${g ? 'tw' : ''}" style="animation-delay:${(rnd() * 3).toFixed(2)}s"/>`;
+ }).join('');
+ $('#stars').innerHTML = dots(36, 600, 430);
+ $('#wstars').innerHTML = dots(50, 1200, 260);
+
+ const bub = $('#bub'), conf = $('#conf'), cv = $('#cv'), belly = $('#belly'), halo = $('#halo');
+ const say = v => v < 35
+  ? `Mình mới chắc khoảng ${v}%. Chưa đủ để quyết. Để mình hỏi thêm người chơi đã.`
+  : v < 75
+  ? `Chắc khoảng ${v}%. Đủ để thử nhỏ với vài trăm người chơi, chưa đủ để làm lớn.`
+  : `Chắc ${v}% rồi: số liệu và người chơi cùng nói một điều. Làm thôi!`;
+ const setConf = () => {
+  const v = +conf.value;
+  cv.textContent = v + '%';
+  belly.setAttribute('opacity', (.3 + .7 * v / 100).toFixed(2));
+  halo.setAttribute('opacity', (.08 + .92 * v / 100).toFixed(2));
+  bub.textContent = say(v);
+ };
+ conf.addEventListener('input', setConf);
+ belly.setAttribute('opacity', '.79');
+
+ const hero = $('#hero'), sw = $('#swarm'), btn = $('#split');
+ let on = false, t = 0, raf = 0;
+ sw.innerHTML = Array.from({length: 10}, () => '<g><circle r="16" fill="url(#sg)" opacity=".7"/><circle r="5" fill="#f2ff8a"/></g>').join('');
+ const bugs = [...sw.children];
+ const place = () => bugs.forEach((b, i) => {
+  const a = t + i * Math.PI / 5;
+  b.setAttribute('transform', `translate(${(300 + 238 * Math.cos(a)).toFixed(1)} ${(336 + 196 * Math.sin(a)).toFixed(1)})`);
+ });
+ const loop = () => { t += .004; place(); raf = requestAnimationFrame(loop); };
+ sw.style.display = 'none';
+ btn.addEventListener('click', () => {
+  on = !on;
+  hero.classList.toggle('sw', on);
+  sw.style.display = on ? '' : 'none';
+  btn.textContent = on ? 'Hợp lại thành một' : 'Tách thành 10 con';
+  cancelAnimationFrame(raf);
+  if (on) {
+   place();
+   if (!still) loop();
+   bub.textContent = 'Giờ mình là mười con. Mỗi con nhìn người chơi từ một góc: chơi lúc nào, chơi với ai, vì sao quay lại, vì sao bỏ đi… Rồi cả bầy hợp lại thành một kết luận.';
+  } else setConf();
+ });
+
+ const w = $('#w'), mv = $('#mv'), lis = [...document.querySelectorAll('#steps li')];
+ const pos = [[200, 250], [600, 360], [1010, 236]];
+ const act = i => {
+  w.className = 'w a' + i;
+  lis.forEach((l, k) => l.classList.toggle('on', k === i));
+  mv.style.transform = `translate(${pos[i][0]}px,${pos[i][1]}px)`;
+ };
+ const hook = el => {
+  const i = +el.dataset.i;
+  el.addEventListener('mouseenter', () => act(i));
+  el.addEventListener('focus', () => act(i));
+  el.addEventListener('click', () => act(i));
+  el.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); act(i); } });
+ };
+ document.querySelectorAll('.z, #steps li').forEach(hook);
+ w.addEventListener('mouseleave', () => { w.className = 'w'; lis.forEach(l => l.classList.remove('on')); });
+}
+</script>
+</body>
+</html>

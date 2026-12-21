@@ -307,6 +307,10 @@ defaults:
       path: "assets"
     values:
       sitemap: false
+  - scope:
+      path: "apply"
+    values:
+      sitemap: false
 
 sass:
   style: compressed
@@ -323,7 +327,7 @@ jekyll-minifier:
   # breaking every spacing/positioning utility (e.g. .fixed-top -> broken navbar). Disable it.
   compress_css: false
   # JS minification is delegated to jekyll-terser (compress_javascript above is false).
-  exclude: ["robots.txt"]
+  exclude: ["robots.txt", "apply/**/*"]
 
 # -----------------------------------------------------------------------------
 # Terser
