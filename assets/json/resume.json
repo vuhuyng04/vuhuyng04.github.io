@@ -21,11 +21,11 @@
       "position": "AI in Action Trainee",
       "location": "Hanoi, Vietnam",
       "startDate": "2026-09-01",
-      "endDate": "",
-      "summary": "Selected for the advanced track of Vingroup's 20,000 Applied AI Talent Program — an intensive, SFIA-aligned program pairing coursework with hands-on AI projects delivered at Vingroup companies.",
+      "endDate": "2026-12-10",
+      "summary": "Completed the advanced track of Vingroup's 20,000 Applied AI Talent Program — an intensive, SFIA-aligned program pairing coursework with hands-on AI projects delivered at Vingroup companies.",
       "highlights": [
-        "Building production-grade agentic AI systems: multi-agent orchestration with LangGraph, tool integration via the Model Context Protocol (MCP) and agent-to-agent (A2A) communication, retrieval-augmented generation, and LLM evaluation and guardrails.",
-        "Applying LLMOps and observability practices — containerized deployment with Docker and monitoring/tracing stacks (Prometheus, Grafana, OpenTelemetry) — to ship reliable, cost-aware AI services."
+        "Built production-grade agentic AI systems: multi-agent orchestration with LangGraph, tool integration via the Model Context Protocol (MCP) and agent-to-agent (A2A) communication, retrieval-augmented generation, and LLM evaluation and guardrails.",
+        "Applied LLMOps and observability practices — containerized deployment with Docker and monitoring/tracing stacks (Prometheus, Grafana, OpenTelemetry) — to ship reliable, cost-aware AI services."
       ]
     },
     {
