@@ -424,10 +424,9 @@ a.cv-ref-name:hover {
   display: block;
 }
 
-/* The about layout hard-codes its section headings in lower case
-   ("selected publications", "news"); title-case them. */
-.post h2 > a[href$="/publications/"],
-.post h2 > a[href$="/news/"] {
+/* The about layout hard-codes its "selected publications" heading in lower
+   case; title-case it. */
+.post h2 > a[href$="/publications/"] {
   text-transform: capitalize;
 }
 

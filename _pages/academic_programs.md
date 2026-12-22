@@ -80,6 +80,9 @@ TWO THINGS THIS FILE HAS TO GET RIGHT, both of which fail silently:
 <dd>Machine Learning · Deep Learning · Computer Vision and NLP · GenAI and LLMs</dd>
 </dl>
 <p class="entry-links"><a href="https://lms.aivietnam.edu.vn/verification/accomplishments/72751297" target="_blank" rel="noopener">Verify</a>{% if aio %}<a href="{{ aio_url }}" target="_blank" rel="noopener">Certificates (PDF)</a>{% endif %}</p>
+<div class="entry-figure">
+{% include figure.liquid loading="lazy" path="assets/img/programs/ai-viet-nam-aio2024-graduation.jpg" class="img-fluid rounded z-depth-1" zoomable=true alt="AI VIET NAM AIO2024 certificate of graduation for the GenAI and LLMs module" %}
+</div>
 </div>
 </article>
 </div>

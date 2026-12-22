@@ -17,9 +17,9 @@ selected_papers: true
 social: true
 
 announcements:
-  enabled: true
-  scrollable: false
-  limit: 4
+  enabled: false
+  scrollable: true
+  limit: 5
 
 latest_posts:
   enabled: false
