@@ -14,6 +14,17 @@ nav_order: 2
   assets/json/resume.json in sync so the Resume page lists the same awards.
 -->
 
+### FPT Future Tech Talents 2026 Scholarship — QACI
+
+Quantum AI & Cyber Security Institute (QACI), within the FPT Corporation technology
+ecosystem. Announced 7 December 2026.
+
+One of four FPT University Can Tho students selected, from the Artificial
+Intelligence major. The scholarship is worth VND 30 million for a three-month
+internship in QACI's specialist lab under expert guidance. The programme covers
+artificial intelligence, cyber security and quantum technology.
+([announcement](https://cantho.fpt.edu.vn/hoc-bong-fpt-future-tech-talents-2026/))
+
 ### Best Paper Award — EAI FISAT 2026
 
 EAI–FPT International Conference on Intelligent Systems and Advanced
