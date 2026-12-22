@@ -5,7 +5,6 @@ permalink: /projects/
 description: Selected work in NLP, retrieval-augmented generation, and applied machine learning.
 nav: true
 nav_order: 5
-display_categories: [work]
 horizontal: false
 ---
 

@@ -6,7 +6,7 @@
     "email": "nguyenvuhuyofficial@gmail.com",
     "phone": "(+84) 379 934 607",
     "url": "https://vuhuyng04.github.io",
-    "summary": "Data scientist and AI engineer working on natural language processing, retrieval-augmented generation, and agentic AI systems. My work spans the full path from data to a deployed model: exploration and feature engineering, training and evaluation, and serving the result behind an API. I hold a Degree of Bachelor in Information Technology from FPT University, specializing in Artificial Intelligence, and have published peer-reviewed work on low-resource machine translation and object detection.",
+    "summary": "AI and data scientist working on natural language processing, with research interests in agentic AI systems, retrieval-augmented generation, low-resource machine translation, and LLM evaluation and guardrails. Degree of Bachelor in Information Technology from FPT University, specializing in Artificial Intelligence. Peer-reviewed publications in semantic candidate–job matching (Best Paper Award, EAI FISAT 2026), low-resource machine translation, and object detection, with hands-on experience taking models from data to deployment behind an API.",
     "location": { "city": "Hanoi", "countryCode": "VN", "region": "Vietnam" },
     "profiles": [
       { "network": "GitHub", "username": "vuhuyng04", "url": "https://github.com/vuhuyng04" },
@@ -30,7 +30,7 @@
     },
     {
       "name": "TPBank",
-      "position": "Fresher Data Scientist",
+      "position": "Data Science Collaborator",
       "location": "Hanoi, Vietnam",
       "startDate": "2026-03-01",
       "endDate": "2026-06-30",
@@ -85,7 +85,7 @@
       "publisher": "EAI FISAT 2026 · Springer, EAI SICC series",
       "releaseDate": "2026",
       "url": "https://fisat.eai-conferences.org/2026/",
-      "summary": "Third author. Best Paper Award. Ho Chi Minh City, 25–27 November 2026."
+      "summary": "Third author. Best Paper Award. Ho Chi Minh City, 25–26 November 2026."
     },
     {
       "name": "Low-Resource English–Vietnamese Translation: A Comparative Study of mBART-50 and NLLB",
@@ -126,7 +126,7 @@
   ],
   "certificates": [
     {
-      "name": "VinUni × Vingroup — AI in Action (AI20k) Programme Completion Certificate",
+      "name": "VinUni × Vingroup — AI in Action (AI20k) Program Completion Certificate",
       "issuer": "VinUni × Vingroup",
       "date": "2026",
       "url": "https://vinuni.edu.vn/aithucchien/"

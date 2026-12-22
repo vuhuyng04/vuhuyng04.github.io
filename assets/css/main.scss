@@ -47,6 +47,8 @@
   --global-theme-color: #1f5fa8;
   --global-hover-color: #174a85;
   --global-code-bg-color: rgba(31, 95, 168, 0.06);
+  /* The gem's highlight is dark red; it outlines the publication award button. */
+  --global-highlight-color: #1f5fa8;
 }
 
 html[data-theme="dark"] {
@@ -206,16 +208,16 @@ a.cv-ref-name:hover {
   background: #000;
 }
 
-/* /awards/ — one entry per award: a date column on the left, then type label,
+/* Entry list shared by /awards/ and /academic-programs/ — one entry per item: a date column on the left, then type label,
    title, awarding body, details and links. Collapses to a single column on
    narrow screens. */
-.award-list {
+.entry-list {
   display: flex;
   flex-direction: column;
   margin-top: 0.5rem;
 }
 
-.award-entry {
+.entry {
   display: grid;
   grid-template-columns: 4.5rem 1fr;
   gap: 1.5rem;
@@ -223,12 +225,12 @@ a.cv-ref-name:hover {
   border-top: 1px solid var(--global-divider-color);
 }
 
-.award-entry:first-child {
+.entry:first-child {
   border-top: 0;
   padding-top: 0.5rem;
 }
 
-.award-date {
+.entry-date {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -236,24 +238,24 @@ a.cv-ref-name:hover {
   line-height: 1.2;
 }
 
-.award-year {
+.entry-year {
   font-size: 1.15rem;
   font-weight: 600;
   color: var(--global-theme-color);
 }
 
-.award-month {
+.entry-month {
   font-size: 0.85rem;
   color: var(--global-text-color-light);
   text-transform: uppercase;
   letter-spacing: 0.06em;
 }
 
-.award-body {
+.entry-body {
   min-width: 0;
 }
 
-.award-type {
+.entry-type {
   display: inline-block;
   margin-bottom: 0.35rem;
   font-size: 0.72rem;
@@ -263,40 +265,40 @@ a.cv-ref-name:hover {
   color: var(--global-theme-color);
 }
 
-.award-title {
+.entry-title {
   margin: 0 0 0.25rem;
   font-size: 1.3rem;
   font-weight: 600;
   line-height: 1.3;
 }
 
-.award-org {
+.entry-org {
   margin: 0 0 0.75rem;
   font-size: 0.98rem;
   color: var(--global-text-color-light);
 }
 
-.award-desc,
-.award-paper,
-.award-authors {
+.entry-desc,
+.entry-paper,
+.entry-authors {
   margin: 0 0 0.5rem;
 }
 
-.award-paper {
+.entry-paper {
   font-style: italic;
 }
 
-.award-authors {
+.entry-authors {
   font-size: 0.95rem;
 }
 
-.award-authors em {
+.entry-authors em {
   font-style: normal;
   text-decoration: underline;
   text-underline-offset: 2px;
 }
 
-.award-facts {
+.entry-facts {
   display: grid;
   grid-template-columns: max-content 1fr;
   gap: 0.3rem 1.25rem;
@@ -304,19 +306,19 @@ a.cv-ref-name:hover {
   font-size: 0.95rem;
 }
 
-.award-facts dt {
+.entry-facts dt {
   font-weight: 600;
 }
 
-.award-facts dd {
+.entry-facts dd {
   margin: 0;
 }
 
-.award-links {
+.entry-links {
   margin: 0.5rem 0 0;
 }
 
-.award-links a {
+.entry-links a {
   display: inline-block;
   margin-right: 0.5rem;
   padding: 0.1rem 0.6rem;
@@ -326,30 +328,113 @@ a.cv-ref-name:hover {
   color: var(--global-theme-color);
 }
 
-.award-links a:hover {
+.entry-links a:hover {
   background-color: var(--global-theme-color);
   color: var(--global-hover-text-color);
   text-decoration: none;
 }
 
-.award-figure {
+.entry-figure {
   max-width: 26rem;
   margin-top: 1rem;
 }
 
-.award-figure figure {
+.entry-figure figure {
   margin: 0;
 }
 
 @media (max-width: 576px) {
-  .award-entry {
+  .entry {
     grid-template-columns: 1fr;
     gap: 0.5rem;
   }
 
-  .award-date {
+  .entry-date {
     flex-direction: row;
     gap: 0.5rem;
     align-items: baseline;
   }
+}
+
+/* Section headings on entry pages (/academic-programs/). */
+.entry-section {
+  margin: 2.5rem 0 0.75rem;
+  padding-bottom: 0.4rem;
+  font-size: 1.5rem;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+.entry-section:first-of-type {
+  margin-top: 0.5rem;
+}
+
+/* Compact certificate list on /academic-programs/: year, title, issuer. */
+.cert-list {
+  margin: 0.5rem 0 1rem;
+  padding-left: 0;
+  list-style: none;
+}
+
+.cert-list li {
+  display: grid;
+  grid-template-columns: 4.5rem 1fr;
+  gap: 1.5rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--global-divider-color);
+}
+
+.cert-year {
+  font-weight: 600;
+  color: var(--global-text-color-light);
+}
+
+.cert-body a {
+  font-weight: 500;
+}
+
+.cert-issuer {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--global-text-color-light);
+}
+
+.cert-note {
+  font-size: 0.85rem;
+  color: var(--global-text-color-light);
+}
+
+@media (max-width: 576px) {
+  .cert-list li {
+    grid-template-columns: 3rem 1fr;
+    gap: 0.75rem;
+  }
+}
+
+/* Home page. al_folio_core sets the profile caption in monospace with inline
+   paragraphs; an affiliation block reads better in the body font, one line
+   each. */
+.profile .more-info {
+  font-family: inherit;
+  font-size: 0.92rem;
+  line-height: 1.5;
+  color: var(--global-text-color-light);
+}
+
+.profile .more-info p {
+  display: block;
+}
+
+/* The about layout hard-codes its section headings in lower case
+   ("selected publications", "news"); title-case them. */
+.post h2 > a[href$="/publications/"],
+.post h2 > a[href$="/news/"] {
+  text-transform: capitalize;
+}
+
+/* /projects/ cards. The theme renders card titles as 2rem h2s, which dwarf the
+   one-line summaries underneath; size them like entry titles instead. */
+.projects .card-title {
+  font-size: 1.3rem;
+  font-weight: 500;
+  line-height: 1.3;
 }
